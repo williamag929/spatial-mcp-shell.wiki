@@ -82,3 +82,5 @@ The backend translates raw OpenXR actions into semantic "Spatial Events."
 * **[[PICO Developer Resources](https://developer.picoxr.com/pico-os-6/)](https://developer.picoxr.com/pico-os-6/)**
 
 **Would you like me to focus on the specific Vulkan code for the OpenXR Swapchain or the Rust implementation for the `no-forms-daemon` bridge?**
+
+Future and Socially
