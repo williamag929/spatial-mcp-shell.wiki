@@ -83,4 +83,4 @@ The backend translates raw OpenXR actions into semantic "Spatial Events."
 
 **Would you like me to focus on the specific Vulkan code for the OpenXR Swapchain or the Rust implementation for the `no-forms-daemon` bridge?**
 
-Future and Socially
+[Future and Socially](url)
